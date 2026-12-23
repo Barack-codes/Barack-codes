@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Barack 👋
 
-<!--
-**Barack-codes/Barack-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Young Programmer from Kenya 🇰🇪
 
-Here are some ideas to get you started:
+I am learning to code and building cool things with Python!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🐍 Just built my first **Snake Game** in Python
+- 🌱 Currently learning: **Python, Git & GitHub**
+- 🎯 Goal: Become a great software developer
+- 💻 My first project: [MyPython Snake Game](https://github.com/Barack-codes/MyPython)
+
+### My Skills
+- Python 🐍
+- Git & GitHub
+- VS Code
+
+### Let's Connect!
+- Follow me for my journey from beginner to pro!
+
+> "Every expert was once a beginner. I just started mine!"
